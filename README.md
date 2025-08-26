@@ -18,23 +18,27 @@
 ## 데이터 전처리
 ### 토커나이저 학습
 **Sentence Piece 활용**  
-> import sentencepiece as spt  
-> input = 'QnA.txt'  
-> vocab_size = 10000  
-> model_prefix = 'QnA_chatbot'  
-> cmd = f'--input={input} --model_prefix={model_prefix} --vocab_size={vocab_size}'  
-> spt.SentencePieceTrainer.Train(cmd)
+```
+import sentencepiece as spt  
+input = 'QnA.txt'  
+vocab_size = 10000  
+model_prefix = 'QnA_chatbot'  
+cmd = f'--input={input} --model_prefix={model_prefix} --vocab_size={vocab_size}'  
+spt.SentencePieceTrainer.Train(cmd)
+```
 
 => 여기서 생성한 `QnA_chatbot.vocab` 파일을 활용해 추후 한글 임베딩 진행
 
 <br>
 
 ### 토큰화
-> VOCAB_SIZE = 15000  
+```
+VOCAB_SIZE = 15000  
 from tensorflow.keras.preprocessing.text import Tokenizer  
 Q_tokenizer = Tokenizer(num_words=VOCAB_SIZE, oov_token='<oov>', filters='')  
 Q_tokenizer.fit_on_texts(Q_inputs)  
 Q_inputs_seq = Q_tokenizer.texts_to_sequences(Q_inputs)
+```
 
 💡 `VOCAB_SIZE = 15000`으로 해야 함!  
 => `QnA_chatbot.vocab` 파일을 확인한 결과, 10001개의 셀 확인.  

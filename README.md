@@ -2,12 +2,16 @@
 > 학습 데이터를 활용해 간단한 챗봇을 만들어 보았습니다:)
 
 
-### 챗봇 구현 결과
+### 챗봇 실행 결과
+![수행결과 이미지](chatbot_image/004.png)
+![수행결과 이미지](chatbot_image/001.png)
+![수행결과 이미지](chatbot_image/002.png)
+![수행결과 이미지](chatbot_image/003.png)
 
-<br>
+<br><br>
 
 ## 활용한 파일
-> 출처 : [https://raw.githubusercontent.com/songys/Chatbot_data/refs/heads/master/ChatbotData.csv]
+> 출처 : https://raw.githubusercontent.com/songys/Chatbot_data/refs/heads/master/ChatbotData.csv
 
 <br>
 
